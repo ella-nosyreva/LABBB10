@@ -22,7 +22,9 @@
 
 ### Блок-схема
 
-<img width="662" height="732" alt="Диаграмма без названия drawio (7)" src="https://github.com/user-attachments/assets/c4c7b323-b7f3-472f-b08a-0a979b5433f8" />
+<img width="717" height="792" alt="Диаграмма без названия drawio (3)" src="https://github.com/user-attachments/assets/1669530b-9503-4277-aac3-d4e7c4ba18f9" />
+
+*Исходный код схемы для draw.io: [Shema.drawio](Shema.drawio)*
 
 ## 2. Реализация программы
 
