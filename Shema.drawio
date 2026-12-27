@@ -2,144 +2,113 @@
   <root>
     <mxCell id="0" />
     <mxCell id="1" parent="0" />
-    <mxCell id="start" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="Начало" vertex="1">
-      <mxGeometry height="45" width="140" x="340" y="20" as="geometry" />
+    <mxCell id="start" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;fontStyle=1;" value="Начало" vertex="1">
+      <mxGeometry height="50" width="160" x="330" y="30" as="geometry" />
     </mxCell>
-    <mxCell id="init" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="setlocale(LC_ALL, &quot;Russian&quot;)&lt;br&gt;Объявление переменных" vertex="1">
-      <mxGeometry height="45" width="230" x="295" y="90" as="geometry" />
+    <mxCell id="menu" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" value="Вывод меню (1-4, 0)" vertex="1">
+      <mxGeometry height="55" width="210" x="305" y="115" as="geometry" />
     </mxCell>
-    <mxCell id="menu" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="Вывод меню (1, 2, 3, 0).&lt;br&gt;Ввод choice" vertex="1">
-      <mxGeometry height="50" width="220" x="300" y="160" as="geometry" />
+    <mxCell id="input_choice" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" value="Ввод choice" vertex="1">
+      <mxGeometry height="50" width="180" x="320" y="205" as="geometry" />
     </mxCell>
-    <mxCell id="c1" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="choice == 1?" vertex="1">
-      <mxGeometry height="55" width="150" x="335" y="240" as="geometry" />
+    <mxCell id="switch_node" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;fontStyle=1;" value="choice?" vertex="1">
+      <mxGeometry height="70" width="140" x="340" y="290" as="geometry" />
     </mxCell>
-    <mxCell id="case1_in" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="Ввод d1, d2" vertex="1">
-      <mxGeometry height="45" width="140" x="540" y="245" as="geometry" />
+    <mxCell id="case1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="1: Ввод r&#xa;Если r &gt; 0:&#xa;s = area_square(r)&#xa;вывод s, t, R" vertex="1">
+      <mxGeometry height="75" width="150" x="30" y="405" as="geometry" />
     </mxCell>
-    <mxCell id="case1_calc" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="area = area_rhombus(d1, d2)" vertex="1">
-      <mxGeometry height="45" width="190" x="515" y="310" as="geometry" />
+    <mxCell id="case2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="2: Вызов&#xa;print_definition()" vertex="1">
+      <mxGeometry height="75" width="135" x="195" y="405" as="geometry" />
     </mxCell>
-    <mxCell id="case1_out" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="Вывод area" vertex="1">
-      <mxGeometry height="40" width="140" x="540" y="375" as="geometry" />
+    <mxCell id="case3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="3: Ввод r (int)&#xa;Если r &gt; 0:&#xa;ввод ch&#xa;draw_square(r*2, ch)" vertex="1">
+      <mxGeometry height="75" width="145" x="345" y="405" as="geometry" />
     </mxCell>
-    <mxCell id="c2" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="choice == 2?" vertex="1">
-      <mxGeometry height="55" width="150" x="335" y="330" as="geometry" />
+    <mxCell id="case4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="4: Ввод r1, r2&#xa;Если r1, r2 &gt; 0:&#xa;compare_squares(s1, s2)&#xa;вывод сравнения" vertex="1">
+      <mxGeometry height="75" width="155" x="505" y="405" as="geometry" />
     </mxCell>
-    <mxCell id="case2" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="definition_rhombus()" vertex="1">
-      <mxGeometry height="45" width="180" x="100" y="335" as="geometry" />
+    <mxCell id="case0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;" value="0: Вывод&#xa;&quot;Завершение&#xa;программы.&quot;" vertex="1">
+      <mxGeometry height="75" width="120" x="675" y="405" as="geometry" />
     </mxCell>
-    <mxCell id="c3" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="choice == 3?" vertex="1">
-      <mxGeometry height="55" width="150" x="335" y="420" as="geometry" />
+    <mxCell id="loop_cond" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;fontStyle=1;" value="choice != 0?" vertex="1">
+      <mxGeometry height="70" width="160" x="330" y="540" as="geometry" />
     </mxCell>
-    <mxCell id="case3_in" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="Ввод size, symbol" vertex="1">
-      <mxGeometry height="45" width="150" x="535" y="430" as="geometry" />
+    <mxCell id="end" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;fontStyle=1;" value="Конец" vertex="1">
+      <mxGeometry height="50" width="160" x="330" y="655" as="geometry" />
     </mxCell>
-    <mxCell id="case3_draw" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="draw_rhombus(size, symbol)" vertex="1">
-      <mxGeometry height="45" width="190" x="515" y="495" as="geometry" />
-    </mxCell>
-    <mxCell id="c0" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="choice == 0?" vertex="1">
-      <mxGeometry height="55" width="150" x="335" y="510" as="geometry" />
-    </mxCell>
-    <mxCell id="case0" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="Вывод «Выход&lt;br&gt;из программы»" vertex="1">
-      <mxGeometry height="45" width="170" x="105" y="515" as="geometry" />
-    </mxCell>
-    <mxCell id="def" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="Вывод «Неверный выбор»" vertex="1">
-      <mxGeometry height="45" width="190" x="315" y="600" as="geometry" />
-    </mxCell>
-    <mxCell id="loop_cond" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="choice != 0?" vertex="1">
-      <mxGeometry height="55" width="150" x="335" y="680" as="geometry" />
-    </mxCell>
-    <mxCell id="end" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#000000;" value="Конец" vertex="1">
-      <mxGeometry height="45" width="130" x="345" y="765" as="geometry" />
-    </mxCell>
-    <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="init">
+    <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" target="menu">
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
-    <mxCell id="e2" edge="1" parent="1" source="init" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="menu">
+    <mxCell id="e2" edge="1" parent="1" source="menu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" target="input_choice">
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
-    <mxCell id="e3" edge="1" parent="1" source="menu" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="c1">
+    <mxCell id="e3" edge="1" parent="1" source="input_choice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" target="switch_node">
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
-    <mxCell id="e4" edge="1" parent="1" source="c1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="case1_in" value="Да">
+    <mxCell id="es1" edge="1" parent="1" source="switch_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" target="case1">
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
-    <mxCell id="e5" edge="1" parent="1" source="case1_in" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="case1_calc">
+    <mxCell id="es2" edge="1" parent="1" source="switch_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" target="case2">
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
-    <mxCell id="e6" edge="1" parent="1" source="case1_calc" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="case1_out">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-    <mxCell id="e7" edge="1" parent="1" source="case1_out" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="loop_cond">
+    <mxCell id="es3" edge="1" parent="1" source="switch_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" target="case3">
       <mxGeometry relative="1" as="geometry">
         <Array as="points">
-          <mxPoint x="740" y="395" />
-          <mxPoint x="740" y="707" />
+          <mxPoint x="410" y="390" />
+          <mxPoint x="410" y="390" />
         </Array>
       </mxGeometry>
     </mxCell>
-    <mxCell id="e8" edge="1" parent="1" source="c1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="c2" value="Нет">
+    <mxCell id="es4" edge="1" parent="1" source="switch_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" target="case4">
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
-    <mxCell id="e9" edge="1" parent="1" source="c2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="case2" value="Да">
+    <mxCell id="es0" edge="1" parent="1" source="switch_node" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" target="case0">
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
-    <mxCell id="e10" edge="1" parent="1" source="case2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="loop_cond">
+    <mxCell id="el1" edge="1" parent="1" source="case1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" target="loop_cond">
       <mxGeometry relative="1" as="geometry">
         <Array as="points">
-          <mxPoint x="70" y="357" />
-          <mxPoint x="70" y="707" />
+          <mxPoint x="105" y="510" />
+          <mxPoint x="410" y="510" />
         </Array>
       </mxGeometry>
     </mxCell>
-    <mxCell id="e11" edge="1" parent="1" source="c2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="c3" value="Нет">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-    <mxCell id="e12" edge="1" parent="1" source="c3" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="case3_in" value="Да">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-    <mxCell id="e13" edge="1" parent="1" source="case3_in" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="case3_draw">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-    <mxCell id="e14" edge="1" parent="1" source="case3_draw" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="loop_cond">
+    <mxCell id="el2" edge="1" parent="1" source="case2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" target="loop_cond">
       <mxGeometry relative="1" as="geometry">
         <Array as="points">
-          <mxPoint x="720" y="517" />
-          <mxPoint x="720" y="707" />
+          <mxPoint x="262" y="510" />
+          <mxPoint x="410" y="510" />
         </Array>
       </mxGeometry>
     </mxCell>
-    <mxCell id="e15" edge="1" parent="1" source="c3" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="c0" value="Нет">
+    <mxCell id="el3" edge="1" parent="1" source="case3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" target="loop_cond">
       <mxGeometry relative="1" as="geometry" />
     </mxCell>
-    <mxCell id="e16" edge="1" parent="1" source="c0" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="case0" value="Да">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-    <mxCell id="e17" edge="1" parent="1" source="case0" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="loop_cond">
+    <mxCell id="el4" edge="1" parent="1" source="case4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" target="loop_cond">
       <mxGeometry relative="1" as="geometry">
         <Array as="points">
-          <mxPoint x="90" y="537" />
-          <mxPoint x="90" y="707" />
+          <mxPoint x="582" y="510" />
+          <mxPoint x="410" y="510" />
         </Array>
       </mxGeometry>
     </mxCell>
-    <mxCell id="e18" edge="1" parent="1" source="c0" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="def" value="Нет">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-    <mxCell id="e19" edge="1" parent="1" source="def" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="loop_cond">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-    <mxCell id="e20" edge="1" parent="1" source="loop_cond" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="menu" value="Да">
+    <mxCell id="el0" edge="1" parent="1" source="case0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" target="loop_cond">
       <mxGeometry relative="1" as="geometry">
         <Array as="points">
-          <mxPoint x="40" y="707" />
-          <mxPoint x="40" y="185" />
+          <mxPoint x="735" y="510" />
+          <mxPoint x="410" y="510" />
         </Array>
       </mxGeometry>
     </mxCell>
-    <mxCell id="e21" edge="1" parent="1" source="loop_cond" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;" target="end" value="Нет">
+    <mxCell id="e_end" edge="1" parent="1" source="loop_cond" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;" target="end" value="Нет">
       <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_loop" edge="1" parent="1" source="loop_cond" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=12;" target="menu" value="Да">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="815" y="575" />
+          <mxPoint x="815" y="142" />
+        </Array>
+      </mxGeometry>
     </mxCell>
   </root>
 </mxGraphModel>
