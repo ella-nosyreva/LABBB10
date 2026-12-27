@@ -25,7 +25,7 @@
 
 ### Блок-схема
 
-<!-- Сюда вставь картинку блок-схемы с GitHub -->
+<img width="382" height="338" alt="Диаграмма без названия drawio (4)" src="https://github.com/user-attachments/assets/a83034d0-69e5-4469-ba10-320bc764b8ee" />
 
 *Исходный код схемы для draw.io: [Shema.drawio](Shema.drawio)*
 
@@ -37,19 +37,19 @@
 
 **Пример 1: Расчет площади**
 
-<img width="787" height="262" alt="image" src="https://github.com/user-attachments/assets/d4699b08-5bf5-485f-bfdd-de0a3e384ebd" />
+<img width="393" height="131" alt="image" src="https://github.com/user-attachments/assets/d4699b08-5bf5-485f-bfdd-de0a3e384ebd" />
 
 **Пример 2: Вывод определения фигуры**
 
-<img width="1418" height="197" alt="image" src="https://github.com/user-attachments/assets/d4626755-a114-4589-8bc5-bc503906378f" />
+<img width="709" height="98" alt="image" src="https://github.com/user-attachments/assets/d4626755-a114-4589-8bc5-bc503906378f" />
 
 **Пример 3: Рисование квадрата**
 
-<img width="813" height="366" alt="image" src="https://github.com/user-attachments/assets/a28ce9bd-12a0-4484-b809-f87cbb0cdb76" />
+<img width="406" height="183" alt="image" src="https://github.com/user-attachments/assets/a28ce9bd-12a0-4484-b809-f87cbb0cdb76" />
 
 **Пример 4: Сравнение двух квадратов**
 
-<img width="716" height="315" alt="image" src="https://github.com/user-attachments/assets/b2adf7b1-7a9e-406b-9d08-020616ad4804" />
+<img width="358" height="157" alt="image" src="https://github.com/user-attachments/assets/b2adf7b1-7a9e-406b-9d08-020616ad4804" />
 
 ## 4. Информация о разработчике
 Носырева Элла 
